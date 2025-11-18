@@ -1,0 +1,35 @@
+# Core dependencies for Unified Gradient Training Pipeline
+
+# Deep Learning
+torch>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Reinforcement Learning
+numpy>=1.24.0
+scipy>=1.10.0
+
+# API & LLM
+openai>=1.0.0
+anthropic>=0.3.0
+
+# Visualization & Logging
+tensorboard>=2.13.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Progress & Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Android Environment (if using real environments)
+# dm-env>=1.6
+# absl-py>=1.4.0
+# grpcio>=1.54.0
+# Pillow>=10.0.0
+
+# Optional: Better performance
+# ninja>=1.11.0
+# flash-attn>=2.0.0
+
